@@ -1,0 +1,5 @@
+# Optional GitHub stock API package discovered during setup:
+# https://github.com/ranaroussi/yfinance
+# Install manually with either command below when GitHub/PyPI access is available:
+# python3 -m pip install git+https://github.com/ranaroussi/yfinance.git
+# python3 -m pip install yfinance
